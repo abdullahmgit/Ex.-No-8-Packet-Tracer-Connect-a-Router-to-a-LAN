@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,7 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="875" height="422" alt="Screenshot 2026-11-28 194138" src="https://github.com/user-attachments/assets/ea18e668-79c5-485d-adc0-315171fef9bb" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -112,9 +113,18 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="922" height="225" alt="Screenshot 2026-11-28 194433" src="https://github.com/user-attachments/assets/6cbd3f2a-6444-4193-8f68-38e1499b3f39" />
+<img width="892" height="172" alt="Screenshot 2026-11-28 194653" src="https://github.com/user-attachments/assets/2543fec7-60c5-46b1-8c10-a568a078fcd9" />
 •	show ip route on R1 and R2<br>
+<img width="802" height="381" alt="Screenshot 2026-11-28 194538" src="https://github.com/user-attachments/assets/96a81313-093f-469f-97a2-cd4dd4d02946" />
+<img width="912" height="360" alt="Screenshot 2026-11-28 194738" src="https://github.com/user-attachments/assets/f4c795b1-acc4-444c-8509-db267b70da4c" />
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+<img width="886" height="242" alt="Screenshot 2026-11-28 194822" src="https://github.com/user-attachments/assets/9163b4ee-034e-4eb0-80d4-7e556866634d" />
+<img width="895" height="135" alt="Screenshot 2026-11-28 194935" src="https://github.com/user-attachments/assets/0b8b7a42-fcbe-42f2-ba33-e4d6abcf0895" />
 •	Interface up messages after no shutdown on each link <br>
+<img width="1410" height="890" alt="Screenshot 2026-11-28 195535" src="https://github.com/user-attachments/assets/e85ee7ab-6976-4fba-9ef0-370ac8aaa740" />
+<img width="1552" height="657" alt="Screenshot 2026-11-28 195936" src="https://github.com/user-attachments/assets/b32b81c8-6c04-46ed-b12b-7be14c06e8c7" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
